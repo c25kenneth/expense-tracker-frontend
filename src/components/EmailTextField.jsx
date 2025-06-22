@@ -1,0 +1,11 @@
+import React from 'react'
+
+const EmailTextField = () => {
+  return (
+    <div>
+      <input className='w-full p-3 bg-slate-100 rounded-md border border-slate-300 focus:outline-none' type="text" placeholder='john@example.com'/>
+    </div>
+  )
+}
+
+export default EmailTextField
