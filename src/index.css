@@ -17,3 +17,11 @@
         overflow-x: hidden;
     }
 } 
+html {
+    font-family: var(--font-display);
+}
+
+body {
+    background-color: #f3f1f3; // Modified to improve contrast
+    overflow-x: hidden;
+}
